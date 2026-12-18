@@ -4,210 +4,380 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ZEXTA: block Reels and Shorts, keep the apps</title>
-<meta name="description" content="ZEXTA stops endless Reels and YouTube Shorts without deleting the apps. Built for students. Works offline, no account, no ads. 7 days free, then ₹29 a month or ₹129 once. Nothing renews by itself.">
-<meta property="og:title" content="ZEXTA: every minute is yours. Don’t let an algorithm decide how you spend it.">
-<meta property="og:description" content="Block Reels and Shorts, keep the apps. Built for students. Works offline.">
-<meta name="theme-color" content="#50028f">
+<meta name="description" content="ZEXTA blocks Reels and YouTube Shorts on Android without taking your apps away. Works offline, no account. 7 days free, then ₹29 a month or ₹129 once. Nothing renews by itself.">
+<link rel="canonical" href="https://saranshdesigns.github.io/zexta/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZEXTA">
+<meta property="og:url" content="https://saranshdesigns.github.io/zexta/">
+<meta property="og:title" content="ZEXTA: block Reels and Shorts, keep the apps">
+<meta property="og:description" content="Stop the endless scroll without deleting Instagram or YouTube. Works offline, no account. 7 days free.">
+<meta property="og:image" content="https://saranshdesigns.github.io/zexta/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ZEXTA. Every minute is yours. Block Reels and Shorts. Keep your chats, feed and the videos you came for.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#140b22">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="preload" href="fonts/BricolageGrotesque-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Inter-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=3">
+<script src="site.js?v=3" defer></script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<header class="hero">
-  <div class="wrap">
-    <div class="bar">
-      <a class="brand" href="./"><img src="logo.svg" alt=""><span>ZEXTA</span></a>
-      <nav aria-label="Main">
-        <a href="#students">For students</a>
-        <a href="#compare">Compare</a>
-        <a href="#privacy">Privacy</a>
-        <a href="privacy.html">Privacy policy</a>
-      </nav>
-    </div>
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect width="14" height="20" x="5" y="2" rx="2"/><path d="M12 18h.01"/></symbol>
+  <symbol id="i-user-x" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="m17 8 5 5"/><path d="m22 8-5 5"/></symbol>
+  <symbol id="i-eye-off" viewBox="0 0 24 24"><path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49"/><path d="M14.084 14.158a3 3 0 0 1-4.242-4.242"/><path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143"/><path d="m2 2 20 20"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="5" rx="2"/><path d="M2 10h20"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><rect x="14" y="4" width="4" height="16" rx="1"/><rect x="6" y="4" width="4" height="16" rx="1"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="m6 3 14 9-14 9Z"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+  <symbol id="i-clips" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="m9 8 6 4-6 4Z"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+</svg>
 
-    <div class="hero-grid">
-      <div>
-        <h1>Every minute is yours. <span class="line2">Don’t let an algorithm decide how you spend it.</span></h1>
-        <p class="lead">ZEXTA stops endless Reels and YouTube Shorts without taking your apps away. Messages, stories, your feed and the videos you came for keep working.</p>
-        <div class="cta-row">
-          <a class="btn" href="https://play.google.com/store/apps/details?id=com.satya.zexta">Get it on Google Play</a>
-          <span class="cta-note">7 days free. Then ₹29 a month or ₹129 once. Nothing renews by itself.</span>
-        </div>
-      </div>
-
-      <div class="phone" id="phone" role="img" aria-label="Animation: a feed of short videos scrolls endlessly, then ZEXTA covers the Reels button and the scrolling stops.">
-        <div class="feed" aria-hidden="true">
-          <div class="reel-track">
-            <div class="reel"></div><div class="reel"></div><div class="reel"></div><div class="reel"></div>
-          </div>
-        </div>
-        <div class="calm" aria-hidden="true">
-          <div><strong>Reels limit reached</strong><span>Your messages and feed still work.</span></div>
-        </div>
-        <div class="tabs" aria-hidden="true">
-          <div class="tab"></div><div class="tab"></div><div class="tab reels"></div><div class="tab"></div><div class="tab"></div>
-          <div class="cover"><svg viewBox="0 0 24 24" fill="none" stroke="#8E8E93" stroke-width="2.4" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
-        </div>
-      </div>
-    </div>
-  </div>
+<header class="nav-wrap">
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="./" aria-label="ZEXTA home"><img src="logo.svg" alt="" width="32" height="32"><span>ZEXTA</span></a>
+    <ul class="nav-links">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#price">Price</a></li>
+      <li><a href="#faq">Questions</a></li>
+    </ul>
+    <a class="btn btn-play btn-sm" data-play href="https://play.google.com/store/apps/details?id=com.satya.zexta&amp;referrer=utm_source%3Dwebsite&amp;utm_source=website">Get the app</a>
+  </nav>
 </header>
 
-<main>
-  <section id="students">
-    <div class="wrap students">
-      <div>
-        <h2>Made for students. Useful for everyone.</h2>
-        <p class="intro">Ten minutes of Shorts becomes an hour before an exam. ZEXTA puts a limit where the scroll starts, and keeps everything you actually need your phone for.</p>
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1 data-enter style="--d:0">Stop the scroll. <span class="mark">Keep the apps.</span></h1>
+        <p class="lead" data-enter style="--d:1">ZEXTA blocks Reels and YouTube Shorts on your Android phone. Messages, stories, your feed and the videos you came for keep working.</p>
+        <div class="cta" data-enter style="--d:2">
+          <a class="btn btn-play btn-lg" data-play href="https://play.google.com/store/apps/details?id=com.satya.zexta&amp;referrer=utm_source%3Dwebsite&amp;utm_source=website">Get it on Google Play <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <p class="cta-note">7 days free. Then <span class="num">₹29</span> a month or <span class="num">₹129</span> once. Nothing renews by itself.</p>
+        </div>
+        <ul class="facts" data-enter style="--d:3">
+          <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Works offline</li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>No account</li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>No ads</li>
+        </ul>
       </div>
-      <ul class="uses">
-        <li><b>Study blocks that mean it</b><span>Start a focus block and ZEXTA closes the apps you picked until it ends. Strict mode takes away the pause button.</span></li>
-        <li><b>Exam-week commitment</b><span>Lock your limits until Sunday. Give a friend or parent the unlock code, so ending early needs them.</span></li>
-        <li><b>Limits, not bans</b><span>Allow 15 minutes of Reels a day, or none. Instagram and YouTube stay open for messages, classes and tutorials.</span></li>
-        <li><b>See where the time went</b><span>Real daily minutes for Instagram, YouTube, Reels and Shorts, from your phone's own screen-time record.</span></li>
+
+      <div class="stage" data-enter style="--d:1">
+        <div class="phone" role="img" aria-label="A phone showing a feed of short videos. ZEXTA covers the short-video tab with a lock and the scrolling stops, with the message: Reels are blocked. Everything else still works.">
+          <div class="screen" aria-hidden="true">
+            <div class="status"><span>11:42</span><i></i></div>
+            <div class="feed">
+              <div class="reels">
+                <div class="reel r1"><b></b><em></em><em></em></div>
+                <div class="reel r2"><b></b><em></em><em></em></div>
+                <div class="reel r3"><b></b><em></em><em></em></div>
+                <div class="reel r4"><b></b><em></em><em></em></div>
+              </div>
+              <div class="rail-icons">
+                <svg class="i"><use href="#i-heart"/></svg>
+                <svg class="i"><use href="#i-chat"/></svg>
+                <svg class="i"><use href="#i-arrow"/></svg>
+              </div>
+            </div>
+            <div class="scrim"></div>
+            <div class="blockcard">
+              <img src="logo.svg" alt="" width="40" height="40">
+              <strong>Reels are blocked</strong>
+              <span>Everything else still works.</span>
+            </div>
+            <div class="tabbar">
+              <svg class="i"><use href="#i-home"/></svg>
+              <svg class="i"><use href="#i-search"/></svg>
+              <svg class="i"><use href="#i-clips"/></svg>
+              <svg class="i"><use href="#i-chat"/></svg>
+              <svg class="i"><use href="#i-user"/></svg>
+              <div class="cover"><svg class="i"><use href="#i-lock"/></svg></div>
+            </div>
+          </div>
+        </div>
+        <div class="chip chip-a glass" aria-hidden="true"><span class="dot dot-no"><svg class="i"><use href="#i-x"/></svg></span><span><b>Reels</b>blocked all day</span></div>
+        <div class="chip chip-b glass" aria-hidden="true"><span class="dot dot-ok"><svg class="i"><use href="#i-check"/></svg></span><span><b>Messages</b>still open</span></div>
+        <button class="pause" type="button" data-pause hidden aria-pressed="false" aria-label="Pause the animation">
+          <svg class="i i-pause" aria-hidden="true"><use href="#i-pause"/></svg><svg class="i i-play" aria-hidden="true"><use href="#i-play"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section id="blocks" class="sec">
+    <div class="wrap">
+      <div class="head" data-reveal>
+        <h2>Only the endless scroll goes.</h2>
+        <p class="intro">Deleting Instagram costs you your messages. ZEXTA closes the short-video section and leaves the rest of the app alone.</p>
+      </div>
+      <div class="split" data-reveal style="--i:1">
+        <div class="panel glass">
+          <h3><span class="dot dot-no"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></span>Gets blocked</h3>
+          <ul class="rows">
+            <li>Reels in Instagram</li>
+            <li>Shorts in YouTube</li>
+            <li>Both on their websites, in supported browsers</li>
+          </ul>
+          <p class="fine">Or allow a daily limit instead: 15 minutes, 30 minutes, or what you choose.</p>
+        </div>
+        <div class="panel glass">
+          <h3><span class="dot dot-ok"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span>Keeps working</h3>
+          <ul class="rows">
+            <li>Messages</li>
+            <li>Stories</li>
+            <li>Your feed</li>
+            <li>Classes and tutorials</li>
+            <li>The videos you came for</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="sec frame">
+    <div class="wrap">
+      <div class="head" data-reveal>
+        <h2>Made for study. <span class="mark">Useful for everyone.</span></h2>
+        <p class="intro">Ten minutes of Shorts turns into an hour before an exam. ZEXTA puts a limit right where the scroll starts.</p>
+      </div>
+      <ul class="bento">
+        <li class="card" data-reveal style="--i:0">
+          <div class="viz viz-limit" aria-hidden="true">
+            <div class="viz-row"><b>Reels</b><span class="num">15 min a day</span></div>
+            <div class="track"><i></i></div>
+            <small class="num">9 of 15 min used today</small>
+          </div>
+          <h3>Daily limits</h3>
+          <p>Set a daily limit for Reels, Shorts or any app you pick. You get one heads-up when 10 or 5 minutes are left.</p>
+        </li>
+        <li class="card" data-reveal style="--i:1">
+          <div class="viz viz-timer" aria-hidden="true"><span class="num mark">25:00</span><small>Focus · strict</small></div>
+          <h3>Focus sessions</h3>
+          <p>A Pomodoro timer that closes the apps you choose until it ends. Strict mode removes the pause button.</p>
+        </li>
+        <li class="card" data-reveal style="--i:2">
+          <div class="viz viz-week" aria-hidden="true">
+            <span><svg class="i"><use href="#i-lock"/></svg>M</span><span><svg class="i"><use href="#i-lock"/></svg>T</span><span><svg class="i"><use href="#i-lock"/></svg>W</span><span><svg class="i"><use href="#i-lock"/></svg>T</span><span><svg class="i"><use href="#i-lock"/></svg>F</span><span><svg class="i"><use href="#i-lock"/></svg>S</span><span class="open">S</span>
+          </div>
+          <h3>Weekly commitment</h3>
+          <p>Set your limits on Sunday and keep them all week. Ending early takes 24 hours and works once every 30 days.</p>
+        </li>
+        <li class="card" data-reveal style="--i:3">
+          <div class="viz viz-code" aria-hidden="true"><span>4</span><span>8</span><span>2</span><span>7</span></div>
+          <h3>Friend lock</h3>
+          <p>Give a friend or parent the unlock code. Ending a commitment early then needs them.</p>
+        </li>
+        <li class="card" data-reveal style="--i:4">
+          <div class="viz viz-night" aria-hidden="true"><span class="num">11:00 PM</span><i></i><span class="num">7:00 AM</span></div>
+          <h3>Night mode</h3>
+          <p>Reels and Shorts switch off between two times you set, every night. Everything else still works.</p>
+        </li>
+        <li class="card" data-reveal style="--i:5">
+          <div class="viz viz-bars" aria-hidden="true"><i style="--h:92%"></i><i style="--h:80%"></i><i style="--h:68%"></i><i style="--h:52%"></i><i style="--h:44%"></i><i style="--h:36%"></i><i class="now" style="--h:24%"></i></div>
+          <h3>Insights</h3>
+          <p>Your daily minutes for Instagram, YouTube, Reels and Shorts, counted on your phone. Tap any of the last 7 days to see that day.</p>
+        </li>
       </ul>
-    </div>
-  </section>
-
-  <section id="compare">
-    <div class="wrap">
-      <h2>Why not just delete the app?</h2>
-      <p class="intro">Every way of cutting down the scroll costs something. Here is what each one gives up.</p>
-      <div class="compare-wrap">
-        <table class="compare">
-          <thead>
-            <tr>
-              <th scope="col">Approach</th>
-              <th scope="col">Keeps messages, stories and useful videos</th>
-              <th scope="col">Stops only Reels and Shorts</th>
-              <th scope="col">Hard to undo in a weak moment</th>
-              <th scope="col">No account, no app servers</th>
-              <th scope="col">Cost</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th scope="row">Deleting the app</th>
-              <td><span class="no">No</span><small>Everything goes with it</small></td>
-              <td><span class="no">No</span></td>
-              <td><span class="no">No</span><small>Reinstalling takes a minute</small></td>
-              <td><span class="yes">Yes</span></td>
-              <td>Free</td>
-            </tr>
-            <tr>
-              <th scope="row">Phone's built-in app timer</th>
-              <td><span class="no">No</span><small>Pauses the whole app</small></td>
-              <td><span class="no">No</span></td>
-              <td><span class="no">No</span><small>Can be switched off in Settings</small></td>
-              <td><span class="yes">Yes</span></td>
-              <td>Free</td>
-            </tr>
-            <tr>
-              <th scope="row">Many blocker apps</th>
-              <td>Varies</td>
-              <td>Often the whole app</td>
-              <td>Varies</td>
-              <td>Varies<small>Some need an account or sync online</small></td>
-              <td>Often a monthly subscription</td>
-            </tr>
-            <tr class="us">
-              <th scope="row">ZEXTA</th>
-              <td><span class="yes">Yes</span></td>
-              <td><span class="yes">Yes</span><small>In the apps and in browsers</small></td>
-              <td><span class="yes">Yes</span><small>Weekly commitment, friend lock, uninstall protection</small></td>
-              <td><span class="yes">Yes</span><small>Offline, no account</small></td>
-              <td>7 days free, then ₹29 a month or ₹129 once<small>The month doesn’t renew by itself</small></td>
-            </tr>
-          </tbody>
-        </table>
+      <div class="more" data-reveal>
+        <div>
+          <h3>Optional extras</h3>
+          <p class="fine">Off until you switch them on.</p>
+          <ul class="ticks">
+            <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Hide Instagram Explore. Search still works.</li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Hide the YouTube Home feed. Search and Subscriptions still work.</li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Block Snapchat Spotlight and Reddit short videos.</li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Daily limits for Facebook and X.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Also in the app</h3>
+          <ul class="ticks">
+            <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Optional uninstall protection during a commitment or a strict session. You can always remove it from Android’s own settings.</li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>A blocking check. If your phone stops ZEXTA in the background, it tells you and shows the steps to fix it.</li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Light, dark or automatic theme.</li>
+          </ul>
+        </div>
       </div>
-      <p class="footnote">Based on how these approaches usually work. Individual apps differ.</p>
     </div>
   </section>
 
-  <section id="privacy" class="promise">
+  <section id="how" class="sec">
     <div class="wrap">
-      <h2>Private by design</h2>
-      <p class="intro">ZEXTA has no servers, so your data never reaches us.</p>
-      <dl>
-        <div><dt>Works offline</dt><dd>Blocking, limits, the timer and insights all run on your phone, with or without internet.</dd></div>
-        <div><dt>No account, no ads, no trackers</dt><dd>No sign-up, no analytics, no advertising code.</dd></div>
-        <div><dt>Reads only what it needs</dt><dd>It looks for the Reels and Shorts sections and never saves, records or sends what's on your screen.</dd></div>
-        <div><dt>Payments only through Google Play</dt><dd>ZEXTA never sees your card or UPI details. Read the full <a href="privacy.html">privacy policy</a>.</dd></div>
-      </dl>
-    </div>
-  </section>
-
-  <section id="price">
-    <div class="wrap price">
-      <div class="price-big">₹129 once<small>or ₹29 for a month, after 7 free days with everything unlocked</small></div>
-      <ol>
-        <li>Install ZEXTA from Google Play. Everything is unlocked for 7 days.</li>
-        <li>Like it? Get Lifetime for ₹129: pay once, keep it with no renewals. Or pay ₹29 for one month: it is prepaid and doesn’t renew by itself, so you renew only if you want to.</li>
-        <li>No plan, or your month ended? Blocking pauses and protection switches off by itself. The timer and insights stay free.</li>
+      <div class="head" data-reveal>
+        <h2>Set up in three steps.</h2>
+      </div>
+      <ol class="steps">
+        <li data-reveal style="--i:0"><span class="step-n num" aria-hidden="true">01</span><h3>Install ZEXTA</h3><p>Get it from Google Play. Every feature is unlocked for 7 days.</p></li>
+        <li data-reveal style="--i:1"><span class="step-n num" aria-hidden="true">02</span><h3>Turn on Accessibility</h3><p>ZEXTA uses Android’s Accessibility service to find Reels and Shorts. It explains this first, you turn it on yourself in Settings, and you can turn it off at any time.</p></li>
+        <li data-reveal style="--i:2"><span class="step-n num" aria-hidden="true">03</span><h3>Choose what goes</h3><p>Block Reels and Shorts all day, or give them a daily limit. ZEXTA covers the Reels or Shorts button and closes the short videos when you open them.</p></li>
       </ol>
     </div>
   </section>
 
-  <section id="faq">
+  <section id="screens" class="sec sec-tight">
     <div class="wrap">
-      <h2>Questions</h2>
-      <details>
-        <summary>Can ZEXTA read my chats or passwords?</summary>
-        <p>No. It uses Android's Accessibility service only to see which app is open and to find the sections you chose to block, like Reels and Shorts. It never saves, records or sends screen content.</p>
-      </details>
-      <details>
-        <summary>Does it need the internet?</summary>
-        <p>No. Everything works offline. The only time ZEXTA goes online is when Google Play checks your purchase (Lifetime or a month).</p>
-      </details>
-      <details>
-        <summary>Can I get stuck in a commitment?</summary>
-        <p>No. A commitment always unlocks on Sunday. You can end it early with a 24-hour wait, and with your friend's code if you set a friend lock.</p>
-      </details>
-      <details>
-        <summary>A friend gave me a ZEXTA code. Where do I use it?</summary>
-        <p>Open ZEXTA, go to Settings and tap "Have a code?". You can also redeem it in the Play Store under Payments &amp; subscriptions, then open ZEXTA.</p>
-      </details>
-      <details>
-        <summary>Which phones does it work on?</summary>
-        <p>Android 8.0 and newer, including Android 16.</p>
-      </details>
+      <div class="head" data-reveal>
+        <h2>The app, as it is on Google Play.</h2>
+      </div>
+    </div>
+    <div class="shots" data-reveal style="--i:1" role="region" aria-label="ZEXTA screenshots from Google Play. Scroll sideways to see all eight." tabindex="0">
+      <img src="img/screen-1.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Stop the scroll. Keep the apps. ZEXTA’s home screen shows Protection on, with Reels and Shorts blocked.">
+      <img src="img/screen-2.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Block only Shorts, or all of YouTube. During focus you pick Shorts only or the whole app.">
+      <img src="img/screen-3.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Strict study mode. The focus timer shows 18:42 with Pause and Stop crossed out.">
+      <img src="img/screen-4.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Weekly commitment. Limits locked Monday to Saturday, with a four-digit friend lock code.">
+      <img src="img/screen-5.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Night mode. Reels and Shorts are off from 11:00 PM to 7:00 AM; alarms and chats still work.">
+      <img src="img/screen-6.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Blocked in browsers too. Reels and Shorts addresses are blocked; a lecture link and Instagram messages stay open.">
+      <img src="img/screen-7.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Insights. An example chart of Reels and Shorts time per day falling across a week.">
+      <img src="img/screen-8.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Private by design. No account, no ads, no tracking, no servers.">
+    </div>
+  </section>
+
+  <section id="why" class="sec">
+    <div class="wrap">
+      <div class="head" data-reveal>
+        <h2>Why not just delete the app?</h2>
+        <p class="intro">Every way of cutting down the scroll costs something. Here is what each one gives up.</p>
+      </div>
+      <ul class="ways">
+        <li class="way" data-reveal style="--i:0">
+          <h3>Deleting the app</h3>
+          <ul class="marks">
+            <li><span class="dot dot-no"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></span>Messages, stories and classes go with it.</li>
+            <li><span class="dot dot-no"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></span>Reinstalling takes a minute.</li>
+          </ul>
+        </li>
+        <li class="way" data-reveal style="--i:1">
+          <h3>Your phone’s app timer</h3>
+          <ul class="marks">
+            <li><span class="dot dot-no"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></span>It pauses the whole app.</li>
+            <li><span class="dot dot-no"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></span>You can switch it off in Settings.</li>
+          </ul>
+        </li>
+        <li class="way way-us glass" data-reveal style="--i:2">
+          <h3>ZEXTA</h3>
+          <ul class="marks">
+            <li><span class="dot dot-ok"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span>Only Reels and Shorts stop, in the apps and in browsers.</li>
+            <li><span class="dot dot-ok"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span>A weekly commitment, a friend’s code and uninstall protection make it hard to undo in a weak moment.</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="private" class="sec">
+    <div class="wrap private">
+      <div class="head" data-reveal>
+        <h2>Private by design.</h2>
+        <p class="intro">The ZEXTA app has no servers of its own. It never sends your screen or usage data anywhere.</p>
+        <p class="fine">This section is about the app. How this website handles data is in the <a href="privacy.html">privacy policy</a>.</p>
+      </div>
+      <dl class="proofs" data-reveal style="--i:1">
+        <div><dt><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>Works offline</dt><dd>Blocking works without internet. Your data stays on your phone, and in your phone’s own Google backup if it’s on.</dd></div>
+        <div><dt><svg class="i" aria-hidden="true"><use href="#i-user-x"/></svg>No account, no ads</dt><dd>The app has no sign-up, no analytics and no trackers.</dd></div>
+        <div><dt><svg class="i" aria-hidden="true"><use href="#i-eye-off"/></svg>Reads only what it needs</dt><dd>It looks for the Reels and Shorts sections. It never saves, records or sends screen content, typed text, passwords or messages.</dd></div>
+        <div><dt><svg class="i" aria-hidden="true"><use href="#i-card"/></svg>Payments through Google Play</dt><dd>ZEXTA never sees your card or UPI details. Its only internet use is Google Play, to confirm your purchase and offer app updates.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="price" class="sec frame">
+    <div class="wrap price">
+      <div class="head" data-reveal>
+        <h2>Try everything for <span class="mark">7 days.</span></h2>
+        <p class="intro">Every feature is unlocked for the first week. After that, choose a plan. Nothing renews by itself.</p>
+        <a class="btn btn-plum btn-lg" data-play href="https://play.google.com/store/apps/details?id=com.satya.zexta&amp;referrer=utm_source%3Dwebsite&amp;utm_source=website">Get it on Google Play <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="plans" data-reveal style="--i:1">
+        <div class="plan">
+          <h3>Lifetime</h3>
+          <p class="amount num"><span class="rs">₹</span>129 <small>once</small></p>
+          <p>Pay once and keep ZEXTA. No renewals.</p>
+        </div>
+        <div class="plan">
+          <h3>Monthly</h3>
+          <p class="amount num"><span class="rs">₹</span>29 <small>a month</small></p>
+          <p>One prepaid month. It doesn’t renew by itself, so you buy another only if you want one.</p>
+        </div>
+        <p class="fine">If you don’t choose a plan, blocking switches off by itself and the timer and insights stay free. Prices are for India. In other countries Google Play shows your local price before you buy.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="sec frame">
+    <div class="wrap faq">
+      <div class="head" data-reveal>
+        <h2>Questions.</h2>
+      </div>
+      <div class="qa" data-reveal style="--i:1">
+        <details>
+          <summary>Can ZEXTA read my chats or passwords?<svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>No. It uses Android’s Accessibility service only to see which app is open and to find the sections you chose to block, like Reels and Shorts. It never saves, records or sends screen content, typed text, passwords or messages.</p>
+        </details>
+        <details>
+          <summary>Does it need the internet?<svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>No. Blocking works offline. The app’s only internet use is Google Play, to confirm your purchase and offer app updates.</p>
+        </details>
+        <details>
+          <summary>What happens after the 7 days?<svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>You choose Monthly or Lifetime. If you don’t, blocking switches off by itself and the timer and insights stay free.</p>
+        </details>
+        <details>
+          <summary>Can I get stuck in a commitment?<svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>No. You set a commitment on Sunday and it holds for that week. Ending early takes 24 hours, needs your friend’s code if you set a friend lock, and works once every 30 days.</p>
+        </details>
+        <details>
+          <summary>Does it work with Google Pay?<svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>Yes. Google Pay refuses payments while an Accessibility service is on, so ZEXTA switches its own off when Google Pay opens. A notification lets you turn it back on with one tap.</p>
+        </details>
+        <details>
+          <summary>A friend gave me a ZEXTA code. Where do I use it?<svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>Open ZEXTA, go to Settings and tap “Have a code?”.</p>
+        </details>
+        <details>
+          <summary>Which phones does it work on?<svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>Android 8.0 and newer.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec close">
+    <div class="wrap">
+      <div class="close-card" data-reveal>
+        <h2>Every minute is yours.</h2>
+        <p class="intro">Don’t let an algorithm decide how you spend it.</p>
+        <a class="btn btn-play btn-lg" data-play href="https://play.google.com/store/apps/details?id=com.satya.zexta&amp;referrer=utm_source%3Dwebsite&amp;utm_source=website">Get it on Google Play <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <p class="cta-note">7 days free. Then <span class="num">₹29</span> a month or <span class="num">₹129</span> once. Nothing renews by itself.</p>
+      </div>
     </div>
   </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <span class="quote">Every minute is yours. Don’t let an algorithm decide how you spend it.</span>
-    <a href="privacy.html">Privacy policy</a>
-    <span>ZEXTA is not affiliated with Instagram, Meta, YouTube, Google, Snap, Reddit or X.</span>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <a class="brand" href="./" aria-label="ZEXTA home"><img src="logo.svg" alt="" width="32" height="32"><span>ZEXTA</span></a>
+    <ul class="foot-links">
+      <li><a href="privacy.html">Privacy policy</a></li>
+      <li><a href="mailto:zextahelp@gmail.com">zextahelp@gmail.com</a></li>
+      <li><button type="button" data-cookie-settings hidden>Cookie settings</button></li>
+    </ul>
+    <p class="fine">ZEXTA is not affiliated with Instagram, Meta, YouTube, Google, Snap, Reddit or X. Google Play is a trademark of Google LLC.</p>
   </div>
 </footer>
-
-<script>
-  // One moment: the feed scrolls, then ZEXTA steps in. Replays when the phone comes back into view.
-  (function () {
-    var phone = document.getElementById('phone');
-    if (!phone) return;
-    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (reduce) { phone.classList.add('limited'); return; }
-    var timer = null;
-    function play() {
-      phone.classList.remove('limited');
-      clearTimeout(timer);
-      timer = setTimeout(function () { phone.classList.add('limited'); }, 3200);
-    }
-    if ('IntersectionObserver' in window) {
-      new IntersectionObserver(function (entries) {
-        entries.forEach(function (e) { if (e.isIntersecting) play(); });
-      }, { threshold: 0.6 }).observe(phone);
-    } else {
-      play();
-    }
-  })();
-</script>
 </body>
 </html>
