@@ -151,6 +151,15 @@
     blocks.forEach(function (b) { b.classList.add('in'); });
   }
 
+  // How it works: the step in the middle of the screen picks the pinned phone's screen. No observer: step 1 stays.
+  var story = doc.querySelector('[data-story]');
+  if (story && 'IntersectionObserver' in root) {
+    var so = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) story.setAttribute('data-step', en.target.getAttribute('data-step-n')); });
+    }, { rootMargin: '-45% 0px -45% 0px' });
+    $$('[data-step-n]').forEach(function (li) { so.observe(li); });
+  }
+
   // Hero phone: the loop rests while it is off screen, and the pause button stops it for good.
   var phone = doc.querySelector('.phone'), pause = doc.querySelector('[data-pause]');
   if (phone && 'IntersectionObserver' in root) {
