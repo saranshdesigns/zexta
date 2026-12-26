@@ -388,6 +388,20 @@ details p { color: var(--ink2); padding: 0 var(--s7) var(--s5) 0; max-width: 42e
 .policy p { color: var(--ink2); }
 .policy a { color: var(--plum); font-weight: 600; }
 
+/* ---------- guide pages (policy layout plus lists and a table) ---------- */
+.guide p + p { margin-top: var(--s4); }
+.guide ul, .guide ol { display: grid; gap: var(--s3); margin-block: var(--s4); padding-left: 1.4em; color: var(--ink2); }
+.guide ul { list-style: disc; }
+.guide ol { list-style: decimal; }
+.guide strong { color: var(--ink); }
+.guide a.btn-plum { color: #fff; margin-top: var(--s4); }
+.table-scroll { overflow-x: auto; margin-block: var(--s4); }
+.guide table { width: 100%; min-width: 680px; border-collapse: collapse; font-size: .9375rem; line-height: 1.5; }
+.guide th, .guide td { padding: var(--s3) var(--s4) var(--s3) 0; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.guide td { color: var(--ink2); }
+.guides { margin-top: var(--s6); color: var(--ink2); }
+.guides a { color: var(--plum); font-weight: 600; }
+
 /* =====================================================================
    Motion. Only for people who have not asked for less. Without this block
    (reduced motion) the page is its own end state: everything shown, still.
